@@ -41,6 +41,5 @@ The movie task uses `data/movies_raw.csv` when `RAPIDAPI_KEY` is not set. To req
 
 ## Database tables
 
-The notebook creates `fde_cars`, `fde_watches`, `fde_televisions`, `oyo_hotels_etl` and `fde_movies` in PostgreSQL. A Supabase connection is only needed for the database cells.
-
+The notebook creates `fde_cars`, `fde_watches`, `fde_televisions`, `oyo_hotels_etl` and `fde_movies` in PostgreSQL. A Supabase connection is secured and we take creaditionals and do it in supabase tables also generated successfully.
 
