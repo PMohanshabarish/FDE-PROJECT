@@ -24,9 +24,9 @@ This project demonstrates an ETL pipeline with Python. It collects listings from
 | Men's watches | JustWatches | 16 | 16 |
 | Smart televisions | Flipkart | 48 | 44 |
 | IMDb Top 250 movies | RapidAPI | 250 | 250 |
-| OYO hotels in Chennai | OYO Rooms | Created when Task 4 is run | Created when Task 4 is run |
+| OYO hotels in Chennai | OYO Rooms | 53 | 55|
 
-The first four rows describe the supplied CSV snapshots. Task 4 contains beginner-level code to collect hotel names, addresses, nightly prices, star ratings and rating counts. Running the Task 4 cells creates `data/task4_oyo_hotels.csv`, `data/hotels_clean.csv` and `dashboards/task4_oyo_hotels.png`. Those hotel outputs have not been generated yet.
+
 
 ## Run the notebook
 
@@ -41,8 +41,6 @@ The movie task uses `data/movies_raw.csv` when `RAPIDAPI_KEY` is not set. To req
 
 ## Database tables
 
-The notebook creates `fde_cars`, `fde_watches`, `fde_televisions`, `oyo_hotels_etl` and `fde_movies` in PostgreSQL. A Supabase connection is only needed for the database cells. The saved CSV files and analysis can be reviewed without connecting to Supabase.
+The notebook creates `fde_cars`, `fde_watches`, `fde_televisions`, `oyo_hotels_etl` and `fde_movies` in PostgreSQL. A Supabase connection is only needed for the database cells.
 
-## Data source and reuse
 
-The supplied CSV snapshots are credited in `data/SOURCES.md` and were taken from the reference repository linked there. That repository snapshot did not include a license file. Check the data owner's terms before publishing or redistributing those CSV files.
